@@ -1,0 +1,91 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Oo]bj/
+[Bb]in/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.sln.docstates
+*.user
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.log
+*.scc
+*.suo
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.csproj.user
+*.resx
+*.resw
+*.snapshot
+
+# ReSharper
+_ReSharper*/
+*.ReSharper*
+*.ReSharper.user
+riderModule.iml
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Node (if using Node.js for frontend tooling)
+node_modules/
+npm-debug.log
+yarn-error.log
+.npm
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Output
+dist/
+publish/
+PublishProfiles/
+
+# ASP.NET Core
+Properties/launchSettings.json
+
+# Docker
+.dockerignore
